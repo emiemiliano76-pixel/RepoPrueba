@@ -8,7 +8,7 @@
         Dim descripcion As String
         Dim fechaNac As Date
 
-
+        ''hola
 
 
     End Structure
